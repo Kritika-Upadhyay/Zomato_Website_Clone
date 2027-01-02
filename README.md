@@ -94,6 +94,15 @@ Through this project, I am practising:
 
 ---
 
+## 👩‍💻 Connect With Me
+
+**Kritika Upadhyay**
+
+- GitHub: [Kritika-Upadhyay](https://github.com/Kritika-Upadhyay)
+- LinkedIn: [Kritika Upadhyay](www.linkedin.com/in/kritika-u-131189421)
+
+---
+
 **Note:** This is a learning project inspired by Zomato's website. It is not an official Zomato product and is not affiliated with Zomato.
 
 Made with ❤️ while learning web development.
