@@ -29,7 +29,7 @@ A front-end clone of the Zomato website, created as a hands-on HTML, CSS, and Ja
 ```text
 Zomato_Website_Clone/
 │
-├── index.html
+├── Index.html
 ├── Investor.html
 │
 ├── CSS/
@@ -46,3 +46,23 @@ Zomato_Website_Clone/
 ```
 
 ---
+
+## 💻 Getting Started
+
+Follow these steps to run the project locally:
+
+1. Clone the repository:
+
+   ```bash
+   git clone <repository-url>
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd Zomato_Website_Clone
+   ```
+
+3. Open the `Index.html` file in your browser.
+
+You can also open the project in VS Code and use the Live Server extension for a better development experience.
