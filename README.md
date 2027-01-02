@@ -1,6 +1,6 @@
 # Zomato Website Clone 🍽️
 
-A front-end clone of the Zomato website, created as a hands-on HTML, CSS, and JavaScript learning project. This project recreates the landing page with a red-themed design, background video, navigation bar, and interactive elements.
+A Zomato-inspired landing page built using HTML, CSS, and JavaScript as a hands-on frontend web development learning project. It features a red-themed design, background video, navigation bar, and basic JavaScript interactions.
 
 ---
 
