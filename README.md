@@ -47,8 +47,12 @@ Zomato_Website_Clone/
 ├── Image/
 │   └── Logo.png
 │
-└── Video/
-    └── bg.mp4
+├── Video/
+│   └── bg.mp4
+│
+└── Screenshots/
+    └── Homepage.png
+
 ```
 
 ---
@@ -81,7 +85,7 @@ This project was created as a hands-on learning exercise
 while following a web development tutorial.
 
 **Learning Source:**
-- Based on a web development tutorial by [Creator Name](Tutorial Link).
+- Based on a web development tutorial by *CodeWithHarry*.
 
 **My Contributions:**
 - Modified the original background image into a video background.
@@ -112,7 +116,7 @@ while following a web development tutorial.
 **Kritika Upadhyay**
 
 - GitHub: [Kritika-Upadhyay](https://github.com/Kritika-Upadhyay)
-- LinkedIn: [Kritika Upadhyay](www.linkedin.com/in/kritika-u-131189421)
+- LinkedIn: [Kritika Upadhyay](https://www.linkedin.com/in/kritika-u-131189421)
 
 ---
 
