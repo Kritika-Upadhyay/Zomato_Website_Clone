@@ -66,3 +66,34 @@ Follow these steps to run the project locally:
 3. Open the `Index.html` file in your browser.
 
 You can also open the project in VS Code and use the Live Server extension for a better development experience.
+
+---
+
+## 📚 Learning Experience
+
+This project is part of my journey into front-end web development. While following a tutorial, I also experimented with the design by incorporating a background video instead of a static background image and making other styling adjustments.
+
+Through this project, I am practising:
+
+- Structuring webpages using semantic HTML.
+- Styling layouts using CSS and Flexbox.
+- Working with images and video assets.
+- Implementing basic JavaScript interactions.
+- Organising files and managing project versions using Git and GitHub.
+
+---
+
+## 🔮 Future Improvements
+
+- Implement functional Login and Sign Up pages.
+- Develop the Investor Relations page.
+- Add a restaurant listing section.
+- Implement search functionality.
+- Improve mobile responsiveness.
+- Add more interactive JavaScript features.
+
+---
+
+**Note:** This is a learning project inspired by Zomato's website. It is not an official Zomato product and is not affiliated with Zomato.
+
+Made with ❤️ while learning web development.
