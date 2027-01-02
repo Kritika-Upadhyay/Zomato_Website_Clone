@@ -4,6 +4,12 @@ A Zomato-inspired landing page built using HTML, CSS, and JavaScript as a hands-
 
 ---
 
+## 📸 Website Preview
+
+![Zomato Website Homepage](Screenshots/Homepage.png)
+
+---
+
 ## 🚀 Features
 
 - **Navigation Bar:** Includes links for Investor Relations, Add Restaurants, Login, and Sign Up.
