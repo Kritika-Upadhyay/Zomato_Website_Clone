@@ -69,17 +69,24 @@ You can also open the project in VS Code and use the Live Server extension for a
 
 ---
 
-## 📚 Learning Experience
+## 📚 Learning Source & Contributions
 
-This project is part of my journey into front-end web development. While following a tutorial, I also experimented with the design by incorporating a background video instead of a static background image and making other styling adjustments.
+This project was created as a hands-on learning exercise
+while following a web development tutorial.
 
-Through this project, I am practising:
+**Learning Source:**
+- Based on a web development tutorial by [Creator Name](Tutorial Link).
 
-- Structuring webpages using semantic HTML.
-- Styling layouts using CSS and Flexbox.
-- Working with images and video assets.
-- Implementing basic JavaScript interactions.
-- Organising files and managing project versions using Git and GitHub.
+**My Contributions:**
+- Modified the original background image into a video background.
+- Customized the website's styling, colors, spacing, and layout.
+- Organized the project into separate HTML, CSS, JavaScript,
+  and asset folders.
+- Worked on implementing JavaScript interactions.
+
+**AI Assistance:**
+- Used AI assistance for understanding CSS concepts,
+  debugging, and improving parts of the code.
 
 ---
 
